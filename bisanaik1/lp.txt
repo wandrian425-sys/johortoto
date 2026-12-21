@@ -32,12 +32,12 @@
     <link rel="preload" href="https://public-assets.envato-static.com/assets/generated_sprites/common-5af54247f3a645893af51456ee4c483f6530608e9c15ca4a8ac5a6e994d9a340.png" as="image">
     <title>JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik</title>
     <meta name="description" content="JOHORTOTO menghadirkan tautan login alternatif yang bikin banyak orang melirik karena aksesnya yang stabil, cepat, dan selalu siap digunakan kapan saja. Dan tautan login alternatif JOHORTOTO menjadi solusi praktis bagi pemain yang ingin tetap terhubung tanpa hambatan.">
-	  <link rel="amphtml" href="https://ganti-aja/" />
-    <link rel="alternate" hreflang="id-id" href="https://sementara-aja/"/>
-    <link rel="alternate" href="https://sementara-aja/"/>
-    <link rel="alternate" hreflang="id" href="https://sementara-aja/"/>
-    <link rel="alternate" hreflang="en" href="https://sementara-aja/"/>
-    <link rel="alternate" hreflang="x-default" href="https://sementara-aja/"/>
+	  <link rel="amphtml" href="https://logintaophilippine.pages.dev/" />
+    <link rel="alternate" hreflang="id-id" href="https://taophilippine.com/"/>
+    <link rel="alternate" href="https://taophilippine.com/"/>
+    <link rel="alternate" hreflang="id" href="https://taophilippine.com/"/>
+    <link rel="alternate" hreflang="en" href="https://taophilippine.com/"/>
+    <link rel="alternate" hreflang="x-default" href="https://taophilippine.com/"/>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/x-icon" href="https://imgjohor.io/postgambar/icon-johortoto.webp">
     <link rel="apple-touch-icon-precomposed" type="image/x-icon" href="https://imgjohor.io/postgambar/icon-johortoto.webp" sizes="72x72">
@@ -49,7 +49,7 @@
     <link rel="stylesheet" href="https://public-assets.envato-static.com/assets/market/pages/default/index-ffa1c54dffd67e25782769d410efcfaa8c68b66002df4c034913ae320bfe6896.css" media="all">
     <script src="https://public-assets.envato-static.com/assets/components/brand_neue_tokens-f25ae27cb18329d3bba5e95810e5535514237937774fca40a02d8e2635fa20d6.js" nonce="TFNQUvYHwdi8uHoMheRs/Q==" defer></script>
     <meta name="theme-color" content="#333333">
-    <link rel="canonical" href="https://sementara-aja/">
+    <link rel="canonical" href="https://taophilippine.com/">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,10 +63,10 @@
   },
   "sku": "JOHORTOTO",
   "mpn": "77GCR-001",
-  "url": "https://sementara-aja/",
+  "url": "https://taophilippine.com/",
   "offers": {
     "@type": "Offer",
-    "url": "https://sementara-aja/",
+    "url": "https://taophilippine.com/",
     "priceCurrency": "IDR",
     "price": "0.00",
     "priceValidUntil": "2025-10-21",
@@ -120,31 +120,31 @@
       "@type": "ListItem",
       "position": 1,
       "name": "JOHORTOTO",
-      "item": "https://sementara-aja/"
+      "item": "https://taophilippine.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "JOHORTOTO DAFTAR",
-      "item": "https://sementara-aja/"
+      "item": "https://taophilippine.com/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "JOHORTOTO LOGIN",
-      "item": "https://sementara-aja/"
+      "item": "https://taophilippine.com/"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "JOHORTOTO LINK",
-      "item": "https://sementara-aja/"
+      "item": "https://taophilippine.com/"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "JOHORTOTO LINK ALTERNATIF",
-      "item": "https://sementara-aja/"
+      "item": "https://taophilippine.com/"
     }
   ]
 }
@@ -155,7 +155,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "JOHORTOTO",
-  "url": "https://sementara-aja/",
+  "url": "https://taophilippine.com/",
   "logo": "https://imgjohor.io/postgambar/logo-johortoto.webp",
   "sameAs": [
     "https://www.facebook.com/JOHORTOTO",
@@ -183,7 +183,7 @@
     <meta property="og:title" content="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik">
     <meta property="og:description" content="JOHORTOTO menghadirkan tautan login alternatif yang bikin banyak orang melirik karena aksesnya yang stabil, cepat, dan selalu siap digunakan kapan saja. Dan tautan login alternatif JOHORTOTO menjadi solusi praktis bagi pemain yang ingin tetap terhubung tanpa hambatan."><meta property="og:image" content="https://imgjohor.io/postgambar/gambartbannerjohortoto.png" />
     <meta property="og:image:alt" content="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik" />
-    <meta property="og:url" content="https://sementara-aja/">
+    <meta property="og:url" content="https://taophilippine.com/">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -193,7 +193,7 @@
     <meta name="twitter:image:alt" content="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik" />
     <meta property="og:title" content="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sementara-aja/">
+    <meta property="og:url" content="https://taophilippine.com/">
     <meta property="og:image" content="https://imgjohor.io/postgambar/gambartbannerjohortoto.png" />
     <meta property="og:image:alt" content="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik" />
     <meta property="og:description" content="JOHORTOTO menghadirkan tautan login alternatif yang bikin banyak orang melirik karena aksesnya yang stabil, cepat, dan selalu siap digunakan kapan saja. Dan tautan login alternatif JOHORTOTO menjadi solusi praktis bagi pemain yang ingin tetap terhubung tanpa hambatan.">
@@ -845,13 +845,13 @@
 
 <body class="color-scheme-light" data-view="app impressionTracker" data-responsive="true" data-user-signed-in="false" __processed_046ac43c-cdf6-4311-9a75-3ea1775342f5__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjAuMjYiLCJzY29yZSI6MjAwMjYwfV0=">
 <div style="display:none" data-nosnippet="true">
-<a href="https://sementara-aja/">JOHORTOTO</a>
-<a href="https://sementara-aja/">situs alternatif</a>
-<a href="https://sementara-aja/">link alternatif</a>
-<a href="https://sementara-aja/">situs resmi</a>
-<a href="https://sementara-aja/">website resmi</a>
-<a href="https://sementara-aja/">JOHORTOTO resmi</a>
-<a href="https://sementara-aja/">situs link alternatif</a>
+<a href="https://taophilippine.com/">JOHORTOTO</a>
+<a href="https://taophilippine.com/">situs alternatif</a>
+<a href="https://taophilippine.com/">link alternatif</a>
+<a href="https://taophilippine.com/">situs resmi</a>
+<a href="https://taophilippine.com/">website resmi</a>
+<a href="https://taophilippine.com/">JOHORTOTO resmi</a>
+<a href="https://taophilippine.com/">situs link alternatif</a>
 </div>
     
     <script nonce="TFNQUvYHwdi8uHoMheRs/Q==">
@@ -938,7 +938,7 @@
         <div class="page__off-canvas--left overflow" bis_skin_checked="1">
             <div class="off-canvas-left js-off-canvas-left" bis_skin_checked="1">
                 <div class="off-canvas-left__top" bis_skin_checked="1">
-                    <a href="https://sementara-aja/">EnvatoMarket</a>
+                    <a href="https://taophilippine.com/">EnvatoMarket</a>
                 </div>
 
                 <div class="off-canvas-left__current-site -color-themeforest" bis_skin_checked="1">
@@ -946,40 +946,40 @@
                         Web Themes &amp; Templates
                     </span>
 
-                    <a class="off-canvas-left__current-site-toggle -white-arrow -color-themeforest" data-view="dropdown" data-dropdown-target=".off-canvas-left__sites" href="https://sementara-aja/"></a>
+                    <a class="off-canvas-left__current-site-toggle -white-arrow -color-themeforest" data-view="dropdown" data-dropdown-target=".off-canvas-left__sites" href="https://taophilippine.com/"></a>
                 </div>
 
                 <div class="off-canvas-left__sites is-hidden" id="off-canvas-sites" bis_skin_checked="1">
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">
                             Code
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">
                             Video
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">
                             Audio
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">
                             Graphics
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">Photos
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://sementara-aja/">
+                    <a class="off-canvas-left__site" href="https://taophilippine.com/">
                         <span class="off-canvas-left__site-title">
                             3D Files
                         </span>
@@ -988,7 +988,7 @@
                 </div>
 
                 <div class="off-canvas-left__search" bis_skin_checked="1">
-                    <form id="search" action="https://sementara-aja/" accept-charset="UTF-8" method="get">
+                    <form id="search" action="https://taophilippine.com/" accept-charset="UTF-8" method="get">
                         <div class="search-field -border-none" bis_skin_checked="1">
                             <div class="search-field__input" bis_skin_checked="1">
                                 <input id="term" name="term" type="search" placeholder="Search" class="search-field__input-field">
@@ -1003,393 +1003,393 @@
                 <ul>
 
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-all-items" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-all-items" href="https://taophilippine.com/">
                             All Items
                         </a>
                         <ul class="is-hidden" id="off-canvas-all-items">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Featured Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Featured Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Top New Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Top New Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Follow Feed</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Follow Feed</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Top Authors</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Top Authors</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Top New
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Top New
                                     Authors</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Public Collections</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Public Collections</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">View All Categories</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">View All Categories</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-wordpress" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-wordpress" href="https://taophilippine.com/">
                             WordPress
                         </a>
                         <ul class="is-hidden" id="off-canvas-wordpress">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all
                                     WordPress</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Blog /
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Blog /
                                     Magazine</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">BuddyPress</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">BuddyPress</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Corporate</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Corporate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Creative</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Creative</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Directory &amp; Listings</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Directory &amp; Listings</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">eCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">eCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Education</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Education</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Elementor</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Elementor</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Mobile</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Mobile</a>
                             </li>
-                            <li><a class="off-canvas-category-link--sub" href="https://sementara-aja/">Nonprofit</a>
+                            <li><a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Nonprofit</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Real
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Real
                                     Estate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Retail</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Retail</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Wedding</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Wedding</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Miscellaneous</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">WordPress Plugins</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">WordPress Plugins</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-elementor" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-elementor" href="https://taophilippine.com/">
                             Elementor
                         </a>
                         <ul class="is-hidden" id="off-canvas-elementor">
-                            <li><a class="off-canvas-category-link--sub" href="https://sementara-aja/">Template Kits</a></li>
+                            <li><a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Template Kits</a></li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Plugins</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Plugins</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Themes</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Themes</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link--empty" href="https://taophilippine.com/">
                             Hosting
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-html" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-html" href="https://taophilippine.com/">
                             HTML
                         </a>
                         <ul class="is-hidden" id="off-canvas-html">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all
                                     HTML</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Admin Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Admin Templates</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Corporate</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Corporate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Creative</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Creative</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Mobile</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Mobile</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Nonprofit</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Nonprofit</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Personal</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Personal</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Retail</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Retail</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Specialty Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Specialty Pages</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Wedding</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Wedding</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-shopify" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-shopify" href="https://taophilippine.com/">
                             Shopify
                         </a>
                         <ul class="is-hidden" id="off-canvas-shopify">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all
                                     Shopify</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Fashion</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Fashion</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Shopping</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Shopping</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Health &amp; Beauty</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Health &amp; Beauty</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link--empty" href="https://taophilippine.com/">
                             Jamstack
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-marketing" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-marketing" href="https://taophilippine.com/">
                             Marketing
                         </a><ul class="is-hidden" id="off-canvas-marketing">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all
                                     Marketing</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Email Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Email Templates</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Landing Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Landing Pages</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Unbounce Landing Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Unbounce Landing Pages</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-cms" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-cms" href="https://taophilippine.com/">
                             CMS
                         </a>
                         <ul class="is-hidden" id="off-canvas-cms">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all CMS</a></li><li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all CMS</a></li><li>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Concrete5</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Concrete5</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Drupal</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Drupal</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">HubSpot CMS Hub</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">HubSpot CMS Hub</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Joomla</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Joomla</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">MODX
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">MODX
                                     Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Moodle</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Moodle</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Webflow</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Webflow</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Weebly</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Weebly</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ecommerce" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ecommerce" href="https://taophilippine.com/">
                             eCommerce
                         </a>
                         <ul class="is-hidden" id="off-canvas-ecommerce">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Show all
                                     eCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">WooCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">WooCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">BigCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">BigCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Drupal Commerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Drupal Commerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Easy Digital Downloads</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Easy Digital Downloads</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Ecwid</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Ecwid</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Magento</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Magento</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">OpenCart</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">OpenCart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">PrestaShop</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">PrestaShop</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Shopify</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Shopify</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Ubercart</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Ubercart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">VirtueMart</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">VirtueMart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Zen
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Zen
                                     Cart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Miscellaneous</a>
                             </li>
                         </ul></li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ui-templates" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ui-templates" href="https://taophilippine.com/">
                             UI Templates
                         </a>
                         <ul class="is-hidden" id="off-canvas-ui-templates">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Figma</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Figma</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Adobe
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Adobe
                                     XD</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Photoshop</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Photoshop</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Sketch</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Sketch</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link--empty" href="https://taophilippine.com/">
                             Plugins
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-more" href="https://sementara-aja/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-more" href="https://taophilippine.com/">
                             More
                         </a>
                         <ul class="is-hidden" id="off-canvas-more">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Blogging</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Blogging</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Courses</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Courses</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Facebook Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Facebook Templates</a>
                             </li>
-                            <li><a class="off-canvas-category-link--sub" href="https://sementara-aja/">Free Elementor Templates</a>
+                            <li><a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Free Elementor Templates</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Free
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Free
                                     WordPress Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Forums</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Forums</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Ghost
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Ghost
                                     Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://sementara-aja/">Tumblr</a>
+                                <a class="off-canvas-category-link--sub" href="https://taophilippine.com/">Tumblr</a>
                             </li>
                             <li>
                                 <a class="off-canvas-category-link--sub external-link elements-nav__category-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
                                     data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
-                                    href="https://sementara-aja/">Unlimited
+                                    href="https://taophilippine.com/">Unlimited
                                     Creative Assets</a>
                             </li>
                         </ul>
@@ -1399,7 +1399,7 @@
                     <li>
                         <a class="elements-nav__category-link external-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
                             data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}"
-                            href="https://sementara-aja/">Unlimited
+                            href="https://taophilippine.com/">Unlimited
                             Downloads</a>
                     </li>
 
@@ -1411,18 +1411,18 @@
 
         <div class="page__off-canvas--right overflow" bis_skin_checked="1">
             <div class="off-canvas-right" bis_skin_checked="1">
-                <a class="off-canvas-right__link--cart" href="https://sementara-aja/">
+                <a class="off-canvas-right__link--cart" href="https://taophilippine.com/">
                     Guest Cart
                     <div class="shopping-cart-summary is-empty" data-view="cartCount" bis_skin_checked="1">
                         <span class="js-cart-summary-count shopping-cart-summary__count">0</span>
                         <i class="e-icon -icon-cart"></i>
                     </div>
                 </a>
-                <a class="off-canvas-right__link" href="https://sementara-aja/  ">
+                <a class="off-canvas-right__link" href="https://taophilippine.com/  ">
                     Create an Envato Account
                     <i class="e-icon -icon-envato"></i>
                 </a>
-                <a class="off-canvas-right__link" href="https://sementara-aja/  ">
+                <a class="off-canvas-right__link" href="https://taophilippine.com/  ">
                     Sign In
                     <i class="e-icon -icon-login"></i>
                 </a>
@@ -1436,7 +1436,7 @@
                         <div class="site-header__mini is-hidden-desktop" bis_skin_checked="1">
                             <div class="header-mini" bis_skin_checked="1">
                                 <div class="header-mini__button--cart" bis_skin_checked="1">
-                                    <a class="btn btn--square" href="https://sementara-aja/">
+                                    <a class="btn btn--square" href="https://taophilippine.com/">
                                         <svg width="14px" height="14px" viewBox="0 0 14 14" class="header-mini__button-cart-icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                             <title>Cart</title>
                                             <path
@@ -1453,21 +1453,21 @@
                                     </a>
                                 </div>
                                 <div class="header-mini__button--account" bis_skin_checked="1">
-                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="right" href="https://sementara-aja/">
+                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="right" href="https://taophilippine.com/">
                                         <i class="e-icon -icon-person"></i>
                                         <span class="is-hidden">Account</span>
                                     </a>
                                 </div>
 
                                 <div class="header-mini__button--categories" bis_skin_checked="1">
-                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="left" href="https://sementara-aja/">
+                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="left" href="https://taophilippine.com/">
                                         <i class="e-icon -icon-hamburger"></i>
                                         <span class="is-hidden">Sites, Search &amp; Categories</span>
                                     </a>
                                 </div>
 
                                 <div class="header-mini__logo" bis_skin_checked="1">
-                                    <a href="https://sementara-aja/">
+                                    <a href="https://taophilippine.com/">
                                         <img alt="Logo Baru" src="https://imgjohor.io/postgambar/logo-johortoto.webp" style="height:40px; width:auto; display:inline-block;">
                                     </a>
                                 </div>
@@ -1482,19 +1482,19 @@
 
                             <div class="grid-container -layout-wide" bis_skin_checked="1">
                                 <div class="global-header__wrapper" bis_skin_checked="1">
-                                    <a href="https://sementara-aja/">
+                                    <a href="https://taophilippine.com/">
                                         <img height="50" alt="Envato Market" class="global-header__logo" src="https://imgjohor.io/postgambar/logo-johortoto.webp">
                                     </a>
                                     <nav class="global-header-menu" role="navigation">
                                         <ul class="global-header-menu__list">
                                             <li class="global-header-menu__list-item">
-                                                <a class="global-header-menu__link" href="https://sementara-aja/">
+                                                <a class="global-header-menu__link" href="https://taophilippine.com/">
                                                     <span class="global-header-menu__link-text">
                                                         JOHORTOTO
                                                     </span>
                                                 </a>
                                             </li><li class="global-header-menu__list-item">
-                                                <a class="global-header-menu__link" href="https://sementara-aja/">
+                                                <a class="global-header-menu__link" href="https://taophilippine.com/">
                                                     <span class="global-header-menu__link-text">
                                                         LINK ALTERNATIF
                                                     </span>
@@ -1503,7 +1503,7 @@
 
 
                                             <li data-view="globalHeaderMenuDropdownHandler" class="global-header-menu__list-item--with-dropdown">
-                                                <a data-lazy-load-trigger="mouseover" class="global-header-menu__link" href="https://sementara-aja/  ">
+                                                <a data-lazy-load-trigger="mouseover" class="global-header-menu__link" href="https://taophilippine.com/  ">
                                                     <svg width="16px" height="16px" viewBox="0 0 16 16" class="global-header-menu__icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                                         <title>Menu</title>
                                                         <path
@@ -1516,7 +1516,7 @@
                                                         DAFTAR
                                                     </span>
                                                 </a>
-                                                </li><li class="global-header-menu__list-item -background-light -border-radius"><a id="spec-link-cart" class="global-header-menu__link h-pr1" href="https://sementara-aja/">
+                                                </li><li class="global-header-menu__list-item -background-light -border-radius"><a id="spec-link-cart" class="global-header-menu__link h-pr1" href="https://taophilippine.com/">
 
                                                         <svg width="16px" height="16px" viewBox="0 0 16 16" class="global-header-menu__icon global-header-menu__icon-cart" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                                         <title>Cart</title>
@@ -1531,7 +1531,7 @@
                                                 </li>
 
                                                 <li class="global-header-menu__list-item -background-light -border-radius">
-                                                    <a class="global-header-menu__link h-pl1" data-view="modalAjax" href="https://sementara-aja/  ">
+                                                    <a class="global-header-menu__link h-pl1" data-view="modalAjax" href="https://taophilippine.com/  ">
                                                         <span id="spec-user-username" class="global-header-menu__link-text">
                                                         MASUK
                                                     </span>
@@ -1619,12 +1619,12 @@
                         <div class="grid-container " bis_skin_checked="1">
                             <nav class="breadcrumbs h-text-truncate  ">
 
-                                <a class="js-breadcrumb-category" href="https://sementara-aja/">JOHORTOTO</a>
+                                <a class="js-breadcrumb-category" href="https://taophilippine.com/">JOHORTOTO</a>
 
 
-                                <a href="https://sementara-aja/" class="js-breadcrumb-category">JOHORTOTO LOGIN</a><a class="js-breadcrumb-category" href="https://sementara-aja/">JOHORTOTO DAFTAR</a>
+                                <a href="https://taophilippine.com/" class="js-breadcrumb-category">JOHORTOTO LOGIN</a><a class="js-breadcrumb-category" href="https://taophilippine.com/">JOHORTOTO DAFTAR</a>
 
-                                <a class="js-breadcrumb-category" href="https://sementara-aja/">JOHORTOTO LINK ALTERNATIF</a>
+                                <a class="js-breadcrumb-category" href="https://taophilippine.com/">JOHORTOTO LINK ALTERNATIF</a>
                             </nav>
 
                             <div class="item-header" data-view="itemHeader" bis_skin_checked="1">
@@ -1638,7 +1638,7 @@
                                     </div>
 
                                     <div class="item-header__normal is-hidden-desktop" bis_skin_checked="1">
-                                        <a class="js-item-header__cart-button e-btn--3d -color-dark -size-m" rel="nofollow" title="Add to Cart" data-view="modalAjax" href="https://sementara-aja/  ">
+                                        <a class="js-item-header__cart-button e-btn--3d -color-dark -size-m" rel="nofollow" title="Add to Cart" data-view="modalAjax" href="https://taophilippine.com/  ">
                                             <span class="item-header__cart-button-icon">
                                                 <img src="https://imgjohor.io/postgambar/icon-johortoto.webp" alt="JOHORTOTO LOGIN" width="24" height="24" style="margin-right: 8px;">
                                             </span>
@@ -1652,7 +1652,7 @@
 
                                 <div class="item-header__details-section" bis_skin_checked="1">
                                     <div class="item-header__author-details" bis_skin_checked="1">
-                                        By <a rel="author" class="js-by-author" href="https://sementara-aja/">JOHORTOTO</a>
+                                        By <a rel="author" class="js-by-author" href="https://taophilippine.com/">JOHORTOTO</a>
                                     </div>
                                     <div class="item-header__sales-count" bis_skin_checked="1">
                                         <svg width="16px" height="16px" viewBox="0 0 16 16" class="item-header__sales-count-icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
@@ -1686,7 +1686,7 @@
                             <!-- Desktop Item Navigation -->
                             <div class="is-hidden-tablet-and-below page-tabs" bis_skin_checked="1">
                                 <ul>
-                                    <li class="selected"><a class="js-item-navigation-item-detailst-link -decoration-none" href="https://sementara-aja/">Item Details</a>
+                                    <li class="selected"><a class="js-item-navigation-item-detailst-link -decoration-none" href="https://taophilippine.com/">Item Details</a>
                                     </li>
                                     <li><a class="js-item-navigation-reviews t-link -decoration-none" href=""><span>Reviews</span><span>
                                                 <div class="rating-detailed-small" bis_skin_checked="1">
@@ -1944,22 +1944,22 @@ a:hover {
                         <ul class="item-bookmarking__left-icons" data-view="bookmarkStatesLoader"><li class="item-bookmarking__control_icons--favorite">
                                 <span>
                                                     <a title="Add to Favorites" data-view="modalAjax"
-                                                        href="https://sementara-aja/"><span
+                                                        href="https://taophilippine.com/"><span
                                                             class="item-bookmarking__control--label">Add to
                                                             Favorites</span></a></span>
 
                             </li>
                             <li class="item-bookmarking__control_icons--collection">
-                                <span><a title="Add to Collection" data-view="modalAjax"href="https://sementara-aja/">
+                                <span><a title="Add to Collection" data-view="modalAjax"href="https://taophilippine.com/">
                                                         <span class="item-bookmarking__control--label">Add to
                                                             Collection</span></a>
                                 </span>
 </div>
                   <div class="button-login-daftar">
-                     <a class="login" href="https://sementara-aja/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
+                     <a class="login" href="https://taophilippine.com/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
                          LOGIN
                      </a>
-                     <a class="register" href="https://sementara-aja/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
+                     <a class="register" href="https://taophilippine.com/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
                          DAFTAR
                      </a>
                             </li>
@@ -1973,7 +1973,7 @@ a:hover {
 
 
 
-                            <a target="_blank" href="https://sementara-aja/  " rel="noopener noreferrer"><img src="https://imgjohor.io/postgambar/gambartbannerjohortoto.png" alt="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik" width="575" height="575" srcset="https://imgjohor.io/postgambar/gambartbannerjohortoto.png 1x" sizes="(min-width: 1024px) 590px, (min-width: 1px) 100vw, 600px"></a>
+                            <a target="_blank" href="https://taophilippine.com/  " rel="noopener noreferrer"><img src="https://imgjohor.io/postgambar/gambartbannerjohortoto.png" alt="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik" width="575" height="575" srcset="https://imgjohor.io/postgambar/gambartbannerjohortoto.png 1x" sizes="(min-width: 1024px) 590px, (min-width: 1px) 100vw, 600px"></a>
                                 <div class="js- item-preview-image__gallery" data-title="JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik - WooCommerce eCommerce Screenshots Gallery" data-url="marketica-marketplace-wordpress-theme/screenshots/modal/8988002" bis_skin_checked="1">
                                 <a class="is-hidden" href="https://s3.envato.com/files/344043819/MARKETICA_PREVIEW/00-marketica-preview-sale37.jpg">MARKETICA_PREVIEW/00-marketica-preview-sale37.jpg</a>
                                 <a class="is-hidden" href="https://s3.envato.com/files/344043819/MARKETICA_PREVIEW/01_marketica2_homepage.png">MARKETICA_PREVIEW/01_marketica2_homepage.png</a>
@@ -2009,10 +2009,10 @@ a:hover {
                             <div class="item-preview__actions" bis_skin_checked="1">
                                 <div id="fullscreen" class="item-preview__preview-buttons" bis_skin_checked="1">
 
-                                    <a href="https://sementara-aja/  " role="button" class="btn-icon live-preview" target="_blank" rel="noopener nofollow">LOGIN
+                                    <a href="https://taophilippine.com/  " role="button" class="btn-icon live-preview" target="_blank" rel="noopener nofollow">LOGIN
                                                     </a>
 
-                                    <a data-view="screenshotGallery" href="https://sementara-aja/  " role="button" class="btn-icon screenshots" target="_blank" rel="noopener">
+                                    <a data-view="screenshotGallery" href="https://taophilippine.com/  " role="button" class="btn-icon screenshots" target="_blank" rel="noopener">
                                                         DAFTAR
                                                     </a>
 
@@ -2027,7 +2027,7 @@ a:hover {
                         <div class="js-item-togglable-content has-toggle" bis_skin_checked="1">
 
                             <div class="js-item-description-toggle item-description-toggle" bis_skin_checked="1">
-                                <a class="item-description-toggle__link" href="https://sementara-aja/">
+                                <a class="item-description-toggle__link" href="https://taophilippine.com/">
                                     <span>Show More <i class="e-icon -icon-chevron-down"></i></span>
                                     <span class="item-description-toggle__less">Show Less <i
                                                             class="e-icon -icon-chevron-down -rotate-180"></i></span>
@@ -2066,7 +2066,7 @@ a:hover {
                         <div class="purchase-panel" bis_skin_checked="1">
                             <div id="purchase-form" class="purchase-form" bis_skin_checked="1">
                                 <form data-view="purchaseForm" data-analytics-has-custom-click="true" data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;JOHORTOTO : Tautan Login Alternatif Yang Bikin Banyak Orang Melirik&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}"
-                                    action="https://sementara-aja/" accept-charset="UTF-8" method="post">
+                                    action="https://taophilippine.com/" accept-charset="UTF-8" method="post">
                                     <input type="hidden" name="authenticity_token" value="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ" autocomplete="off">
                                     <div bis_skin_checked="1"><div data-view="itemVariantSelector" data-id="8988002" data-cookiebot-enabled="true" bis_skin_checked="1">
                                             <div class="purchase-form__selection" bis_skin_checked="1">
@@ -2097,7 +2097,7 @@ a:hover {
                                                         </div>
                                                     </div><div class="flyout__link" bis_skin_checked="1">
                                                         <p class="t-body -size-m h-m0">
-                                                            <a class="t-link -decoration-reversed" target="_blank" href="https://sementara-aja//licenses/standard">View
+                                                            <a class="t-link -decoration-reversed" target="_blank" href="https://taophilippine.com//licenses/standard">View
                                                                                         license details</a>
                                                         </p>
                                                     </div>
@@ -2176,7 +2176,7 @@ a:hover {
                                             </p>
                                         </div>
                             <p>
-                             <a href="https://sementara-aja/" target="_blank">
+                             <a href="https://taophilippine.com/" target="_blank">
                              <img style="display:block;margin-left:auto;margin-right:auto;" src="https://imgjohor.io/postgambar/logo-johortoto.webp" width="300" height="100"/>
                              </a>
                            </p>
@@ -3332,19 +3332,19 @@ document.querySelectorAll(".cok-faq-q").forEach(btn => {
         }
 </style>
 <div class="AGT88-fixed-footer">
-    <a href="https://sementara-aja/  " rel="nofollow noopener" target="_blank">
+    <a href="https://taophilippine.com/  " rel="nofollow noopener" target="_blank">
         <img layout="intrinsic" height="20px" width="20px" src="https://imgjohor.io/postgambar/icon-johortoto.webp" alt="BONUS JOHORTOTO">
         Bonus
     </a>
-    <a href="https://sementara-aja/  " rel="nofollow noopener" target="_blank">
+    <a href="https://taophilippine.com/  " rel="nofollow noopener" target="_blank">
         <img layout="intrinsic" height="20px" width="20px" src="https://imgjohor.io/postgambar/icon-johortoto.webp" alt="LOGIN JOHORTOTO">
         Login
     </a>
-    <a href="https://sementara-aja/  " rel="nofollow noopener" target="_blank" class="tada">
+    <a href="https://taophilippine.com/  " rel="nofollow noopener" target="_blank" class="tada">
         <img layout="intrinsic" height="20px" width="20px" src="https://imgjohor.io/postgambar/icon-johortoto.webp" alt="DAFTAR JOHORTOTO">
         Daftar
     </a>
-    <a href="https://sementara-aja/  " rel="nofollow noopener" target="_blank"
+    <a href="https://taophilippine.com/  " rel="nofollow noopener" target="_blank"
         class="js_live_chat_link live-chat-link">
         <img class="live-chat-icon" layout="intrinsic" height="20px" width="20px" src="https://imgjohor.io/postgambar/icon-johortoto.webp"
             alt="LIVE CHAT JOHORTOTO">
@@ -3685,8 +3685,8 @@ document.querySelectorAll(".cok-faq-q").forEach(btn => {
             <img src="https://imgjohor.io/postgambar/gambartbannerjohortoto.png" alt="Popup Banner" class="popup-image" />
 
             <div class="popup-buttons">
-                <a href="https://sementara-aja/">LOGIN</a>
-                <a href="https://sementara-aja/">DAFTAR</a>
+                <a href="https://taophilippine.com/">LOGIN</a>
+                <a href="https://taophilippine.com/">DAFTAR</a>
             </div>
 
             <div class="popup-footer">
